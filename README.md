@@ -10,8 +10,8 @@ Cinco jogos numa sala só, para até 5 pessoas, cada uma no seu celular. Crie a 
 |---|---|
 | Quiz | Roleta de categorias, mais de 800 perguntas e quatro modos |
 | Cinco Condenados | Tabuleiro com história: classes sorteadas, dados, escolhas e mortes |
-| Dominó | Com monte ou jogo trancado |
-| Mau-mau | Baralho, com cartas especiais |
+| Dominó | Mesa em 3D. Sem peça, passa a vez |
+| Mau-mau | Baralho em mesa 3D, com cartas especiais |
 | Dado Mentiroso | Apostas e blefe |
 
 Também dá para jogar tudo num aparelho só. No dominó, no mau-mau e nos dados, o computador completa a mesa.
