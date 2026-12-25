@@ -1,7 +1,7 @@
 {
   "name": "Mesa de Cinco",
   "short_name": "Mesa",
-  "description": "Quiz, tabuleiro com história, dominó, baralho e dado mentiroso. Até 5 pessoas, cada uma no seu celular.",
+  "description": "Quiz, impostor, desenho, stop, dominó, baralho, batalha naval e mais. Até 5 pessoas, cada uma no seu celular.",
   "lang": "pt-BR",
   "start_url": "./",
   "scope": "./",
