@@ -4,7 +4,7 @@
 
 **[Jogar agora](https://antoniosecret.github.io/Quiz/)**
 
-Quinze jogos numa sala só, para até 5 pessoas, cada uma no seu celular. Crie a sala, mande o código e escolha o jogo.
+Dezesseis jogos numa sala só, para até 5 pessoas, cada uma no seu celular. Crie a sala, mande o código e escolha o jogo.
 
 | Jogo | Como é |
 |---|---|
@@ -19,6 +19,7 @@ Quinze jogos numa sala só, para até 5 pessoas, cada uma no seu celular. Crie a
 | Stop | Uma letra, seis categorias e contestação por voto |
 | Batalha Naval | Mar em 3D, três tiros por vez, de 2 a 5 pessoas |
 | Última Volta | Corrida em 3D, cada um no seu celular, com trânsito, nitro e cinco pistas |
+| Quatro Cores | Descarte por cor e número, com regras da casa |
 | Cinco Condenados | Tabuleiro com três histórias: fantasia sombria, estação espacial e piratas no fundo do mar |
 | Dominó | Mesa em 3D. Sem peça, passa a vez |
 | Mau-mau | Baralho em mesa 3D, com cartas especiais |
