@@ -1,5 +1,5 @@
 /* Guarda o jogo no aparelho. Sem internet, o modo "Um celular só" continua funcionando. */
-const CASCA = 'quiz-casca-v16', FONTES = 'quiz-fontes';
+const CASCA = 'quiz-casca-v20', FONTES = 'quiz-fontes';
 const ARQUIVOS = ['./', './config.js', './manifest.webmanifest', './favicon-32.png', './icone-192.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CASCA).then(c => c.addAll(ARQUIVOS)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('quiz-casca-') && k !== CASCA).map(k => caches.delete(k)))).then(() => self.clients.claim())));
