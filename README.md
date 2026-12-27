@@ -4,16 +4,22 @@
 
 **[Jogar agora](https://antoniosecret.github.io/Quiz/)**
 
-Dezesseis jogos numa sala só, para até 5 pessoas, cada uma no seu celular. Crie a sala, mande o código e escolha o jogo.
+Vinte e dois jogos numa sala só, para até 5 pessoas, cada uma no seu celular. Crie a sala, mande o código e escolha o jogo.
 
 | Jogo | Como é |
 |---|---|
 | Quiz | Roleta de categorias, mais de 800 perguntas e quatro modos |
+| O Grande Assalto | Roubo ao banco em equipe, com provas rápidas e talvez um traidor |
+| Fuga da Prisão | Cada um numa cela em 3D, e a pista está sempre na cela do outro |
+| Última Noite | Sobrevivência na cabana: de dia buscar comida, à noite defender a janela |
+| Império | Estratégia com ordens secretas e simultâneas, pactos e traição |
+| Arena | Tanques ao vivo, paredes que quebram e armas |
 | Donos da Cidade | Compra, venda, aluguel e negociação numa cidade em 3D |
-| Conquista | Guerra por territórios com objetivo secreto |
 | O Caso da Mansão | Investigação com cartas que só você vê |
 | Máfia | Papéis secretos, noite, dia e votação |
-| Leilão de Heranças | Lances secretos por peças genuínas, falsas ou amaldiçoadas |
+| Desarme a Bomba | Um vê a bomba em 3D, os outros têm o manual |
+| Sinuca | Bola 8 e mata-mata, em 3D e com física de verdade |
+| Leilão de Heranças | Pregão ao vivo num salão em 3D, com peças falsas, trunfos e clientes secretos |
 | Impostor | Todos sabem a palavra, menos um. Dicas, voto e blefe |
 | Desenho | Um desenha ao vivo, os outros adivinham |
 | Stop | Uma letra, seis categorias e contestação por voto |
