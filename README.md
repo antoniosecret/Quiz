@@ -4,7 +4,7 @@
 
 **[Jogar agora](https://antoniosecret.github.io/Quiz/)**
 
-Trinta e dois jogos numa sala só, para até 5 pessoas, cada uma no seu celular. Crie a sala, mande o código e escolha o jogo.
+Trinta e quatro jogos numa sala só, para até 5 pessoas, cada uma no seu celular. Crie a sala, mande o código e escolha o jogo.
 
 | Jogo | Como é |
 |---|---|
@@ -15,12 +15,14 @@ Trinta e dois jogos numa sala só, para até 5 pessoas, cada uma no seu celular.
 | Pênaltis | Batedor e goleiro escolhem o canto em segredo |
 | Código Secreto | Dicas de uma palavra só, em times ou todos juntos |
 | Quem disse isso? | Respostas sem nome, e a mesa adivinha o autor |
+| Leilão de Palpites | Prometa quantos consegue citar e prove contra o relógio |
+| Espião no Local | Todos sabem onde estão, menos um |
+| Os Três Macacos | Um não vê, um não ouve, um não fala, e juntos desarmam uma bomba |
 | Quiz | Roleta de categorias, mais de 800 perguntas e quatro modos |
 | O Grande Assalto | Roubo ao banco em equipe, com provas rápidas e talvez um traidor |
 | Fuga da Prisão | Cada um numa cela em 3D, e a pista está sempre na cela do outro |
 | Última Noite | Sobrevivência na cabana: de dia buscar comida, à noite defender a janela |
 | Império | Estratégia com ordens secretas e simultâneas, pactos e traição |
-| Arena | Tanques ao vivo, paredes que quebram e armas |
 | Donos da Cidade | Compra, venda, aluguel e negociação numa cidade em 3D |
 | O Caso da Mansão | Investigação com cartas que só você vê |
 | Máfia | Papéis secretos, noite, dia e votação |
