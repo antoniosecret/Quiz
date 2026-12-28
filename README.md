@@ -4,7 +4,7 @@
 
 **[Jogar agora](https://antoniosecret.github.io/Quiz/)**
 
-Vinte e dois jogos numa sala só, para até 5 pessoas, cada uma no seu celular. Crie a sala, mande o código e escolha o jogo.
+Vinte e cinco jogos numa sala só, para até 5 pessoas, cada uma no seu celular. Crie a sala, mande o código e escolha o jogo.
 
 | Jogo | Como é |
 |---|---|
