@@ -4,10 +4,17 @@
 
 **[Jogar agora](https://antoniosecret.github.io/Quiz/)**
 
-Vinte e cinco jogos numa sala só, para até 5 pessoas, cada uma no seu celular. Crie a sala, mande o código e escolha o jogo.
+Trinta e dois jogos numa sala só, para até 5 pessoas, cada uma no seu celular. Crie a sala, mande o código e escolha o jogo.
 
 | Jogo | Como é |
 |---|---|
+| Truco | Paulista ou mineiro, em dupla ou um contra um, com sinais secretos |
+| Pôquer | Texas, com fichas do jogo e adversários do computador |
+| Volante Dividido | Um carro só, e cada pessoa controla uma parte |
+| Submarino | Mapa, leme, motor, radar, torpedo e reparo, um para cada um |
+| Pênaltis | Batedor e goleiro escolhem o canto em segredo |
+| Código Secreto | Dicas de uma palavra só, em times ou todos juntos |
+| Quem disse isso? | Respostas sem nome, e a mesa adivinha o autor |
 | Quiz | Roleta de categorias, mais de 800 perguntas e quatro modos |
 | O Grande Assalto | Roubo ao banco em equipe, com provas rápidas e talvez um traidor |
 | Fuga da Prisão | Cada um numa cela em 3D, e a pista está sempre na cela do outro |
