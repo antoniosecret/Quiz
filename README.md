@@ -4,7 +4,11 @@
 
 **[Jogar agora](https://antoniosecret.github.io/Quiz/)**
 
-Trinta e quatro jogos numa sala só, para até 10 pessoas, cada uma no seu celular. Crie a sala, mande o código e escolha o jogo.
+Quarenta jogos numa sala só, para até 10 pessoas, cada uma no seu celular. Crie a sala, mande o código e escolha o jogo.
+
+Na tela de escolha dá para montar uma **Noite de jogos**: três a cinco jogos seguidos, com placar e campeão.
+
+Para usar como aplicativo, abra o site no celular e toque em **Instalar como aplicativo**, na tela inicial.
 
 | Jogo | Como é |
 |---|---|
@@ -15,6 +19,15 @@ Trinta e quatro jogos numa sala só, para até 10 pessoas, cada uma no seu celul
 | Pênaltis | Batedor e goleiro escolhem o canto em segredo |
 | Código Secreto | Dicas de uma palavra só, em times ou todos juntos |
 | Quem disse isso? | Respostas sem nome, e a mesa adivinha o autor |
+| O Farol de Santa Vela | História para uma pessoa, em 6 capítulos e 6 finais |
+| Dois Relógios | História em dupla: um em 1958, o outro hoje |
+| A Última Parada | História para uma pessoa: uma passageira some do trem, 6 capítulos e 6 finais |
+| Lobos e Vila | Papéis secretos com vidente, bruxa, caçador e cupido, a partir de 5 pessoas |
+| Telefone Desenhado | Frase vira desenho, desenho vira frase, e no fim todos veem o estrago |
+| Blefe | Invente uma mentira convincente e ache a verdade no meio |
+| Rei por um Dia | Um manda, os outros aconselham, e podem mentir |
+| Conexão Mental | A mesma pergunta para dois, e a resposta tem que ser igual |
+| Quem é o personagem? | Descubra quem é pelas pistas |
 | Leilão de Palpites | Prometa quantos consegue citar e prove contra o relógio |
 | Espião no Local | Todos sabem onde estão, menos um |
 | Os Três Macacos | Um não vê, um não ouve, um não fala, e juntos desarmam uma bomba |
