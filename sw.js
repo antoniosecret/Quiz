@@ -1,5 +1,5 @@
 /* Guarda o jogo inteiro no aparelho. Sem internet, "Neste aparelho" funciona normalmente. */
-const CASCA = 'quiz-casca-v38', FONTES = 'quiz-fontes';
+const CASCA = 'quiz-casca-v39', FONTES = 'quiz-fontes';
 const ARQUIVOS = ['./', './config.js', './manifest.webmanifest', './favicon-32.png', './icone-192.png', './icone-512.png', './apple-touch-icon.png', './icone-recorte.png'];
 const IGUAL = { ignoreVary: true };
 /* As letras do site vêm do Google: guarda todas já na primeira visita. Se falhar, o jogo usa as do celular. */
